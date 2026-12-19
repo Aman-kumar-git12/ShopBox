@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-labelledby="t d">
+  <title id="t">Soapbox</title>
+  <desc id="d">An animated neural brain beside the Soapbox wordmark: think on your feet, speak with structure.</desc>
+  <defs>
+    <radialGradient id="bg" cx="22%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#241f2e"/>
+      <stop offset="1" stop-color="#111815"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#cd8450" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#cd8450" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .serif { font-family: "Fraunces", "Instrument Serif", "Iowan Old Style", Georgia, "Times New Roman", serif; }
+      .sans  { font-family: "Outfit", "DM Sans", "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif; }
+      .fold  { fill: none; stroke: #f2e8d8; stroke-opacity: .18; stroke-width: 2; stroke-linecap: round; }
+      .edge  { stroke: #6bb8d8; stroke-opacity: .35; stroke-width: 1.4; }
+      .pulse { stroke: #cd8450; stroke-width: 2.2; stroke-linecap: round; fill: none;
+               stroke-dasharray: 10 140; animation: travel 3.2s linear infinite; filter: url(#glow); }
+      .p2 { animation-delay: -.8s; } .p3 { animation-delay: -1.6s; } .p4 { animation-delay: -2.4s; }
+      .node  { fill: #f2e8d8; animation: fire 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .n2 { animation-delay: -.4s; } .n3 { animation-delay: -.9s; } .n4 { animation-delay: -1.3s; }
+      .n5 { animation-delay: -1.8s; } .n6 { animation-delay: -2.2s; }
+      .halo { animation: breathe 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .wave { fill: none; stroke: #6bb8d8; stroke-width: 2; stroke-opacity: .7; stroke-linecap: round;
+              stroke-dasharray: 520; animation: draw 5s ease-in-out infinite; }
+      @keyframes travel { from { stroke-dashoffset: 150; } to { stroke-dashoffset: 0; } }
+      @keyframes fire { 0%,100% { fill: #f2e8d8; opacity: .55; transform: scale(1); }
+                        45% { fill: #cd8450; opacity: 1; transform: scale(1.45); } }
+      @keyframes breathe { 0%,100% { opacity: .55; transform: scale(.94); } 50% { opacity: 1; transform: scale(1.06); } }
+      @keyframes draw { 0% { stroke-dashoffset: 520; } 55%,100% { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect width="880" height="280" rx="28" fill="url(#bg)"/>
+  <rect x=".5" y=".5" width="879" height="279" rx="27.5" fill="none" stroke="#f2e8d8" stroke-opacity=".08"/>
+
+  <!-- Brain -->
+  <g transform="translate(64 50)">
+    <ellipse class="halo" cx="104" cy="88" rx="120" ry="104" fill="url(#halo)"/>
+    <path d="M60,150 C30,150 12,128 16,104 C2,92 4,64 22,54 C20,30 42,14 64,20 C74,6 100,2 116,14 C134,2 162,8 170,28 C192,32 204,56 194,76 C206,94 198,120 178,126 C176,144 156,156 136,150 C128,160 108,162 98,152 C88,160 70,160 60,150 Z"
+          fill="#18211d" stroke="#f2e8d8" stroke-opacity=".55" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M120,152 C122,164 128,172 136,178" fill="none" stroke="#f2e8d8" stroke-opacity=".45" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- folds -->
+    <path class="fold" d="M64,20 C72,38 58,50 70,64"/>
+    <path class="fold" d="M116,14 C108,34 124,44 114,62"/>
+    <path class="fold" d="M170,28 C156,40 166,58 150,66"/>
+    <path class="fold" d="M22,54 C40,60 44,78 34,94"/>
+    <path class="fold" d="M194,76 C176,82 172,98 182,112"/>
+    <path class="fold" d="M60,150 C66,134 84,132 92,140"/>
+    <path class="fold" d="M136,150 C132,136 146,124 160,128"/>
+    <!-- network -->
+    <g class="edge">
+      <line x1="50" y1="84" x2="80" y2="50"/><line x1="80" y1="50" x2="106" y2="76"/>
+      <line x1="106" y1="76" x2="134" y2="42"/><line x1="134" y1="42" x2="172" y2="66"/>
+      <line x1="106" y1="76" x2="150" y2="92"/><line x1="150" y1="92" x2="172" y2="66"/>
+      <line x1="50" y1="84" x2="88" y2="114"/><line x1="88" y1="114" x2="106" y2="76"/>
+      <line x1="88" y1="114" x2="128" y2="122"/><line x1="128" y1="122" x2="150" y2="92"/>
+      <line x1="150" y1="92" x2="166" y2="114"/><line x1="58" y1="124" x2="88" y2="114"/>
+    </g>
+    <path class="pulse"    d="M50,84 L80,50 L106,76 L134,42 L172,66"/>
+    <path class="pulse p2" d="M58,124 L88,114 L128,122 L150,92 L172,66"/>
+    <path class="pulse p3" d="M50,84 L88,114 L106,76 L150,92 L166,114"/>
+    <path class="pulse p4" d="M80,50 L106,76 L128,122"/>
+    <circle class="node"    cx="50"  cy="84"  r="4.5"/>
+    <circle class="node n2" cx="80"  cy="50"  r="4.5"/>
+    <circle class="node n3" cx="106" cy="76"  r="5.5"/>
+    <circle class="node n4" cx="134" cy="42"  r="4.5"/>
+    <circle class="node n5" cx="172" cy="66"  r="4.5"/>
+    <circle class="node n6" cx="150" cy="92"  r="5"/>
+    <circle class="node n2" cx="88"  cy="114" r="4.5"/>
+    <circle class="node n4" cx="128" cy="122" r="4.5"/>
+    <circle class="node n5" cx="58"  cy="124" r="4"/>
+    <circle class="node n3" cx="166" cy="114" r="4"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="330" y="132" class="serif" font-size="84" fill="#f2e8d8" letter-spacing="-1">Soapbox</text>
+  <text x="334" y="176" class="sans" font-size="21" fill="#f2e8d8" fill-opacity=".72">Think on your feet. <tspan fill="#cd8450">Speak with structure.</tspan></text>
+  <path class="wave" d="M334,214 h40 l8,-14 l10,26 l10,-34 l10,40 l10,-28 l8,10 h40 l6,-8 l8,16 l6,-8 h40 l8,-14 l10,26 l10,-34 l10,40 l10,-28 l8,10 h40 l6,-8 l8,16 l6,-8 h60"/>
+  <text x="334" y="252" class="sans" font-size="13" fill="#f2e8d8" fill-opacity=".45" letter-spacing="3">IMPROMPTU SPEAKING PRACTICE</text>
+</svg>
